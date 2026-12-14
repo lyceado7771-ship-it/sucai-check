@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sucai-check"
+version = "0.1.0"
+description = "素材体检：剪辑前批量检查视频/音频素材的码率、帧率、音轨等问题"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Charlene" }]
+keywords = ["video", "ffmpeg", "ffprobe", "media", "editing", "素材"]
+
+[project.scripts]
+sucai-check = "sucai_check:main"
+
+[tool.setuptools]
+py-modules = ["sucai_check"]
